@@ -23,3 +23,9 @@ Synthetic payments -> 3 models -> best one by validation PR-AUC -> threshold set
 
 ## Future work
 Real anonymised data, payee network (mule account) graph features, user testing of warnings.
+## Terminal version
+If scikit-learn is unavailable, run:
+
+    python pauseupi_terminal.py
+
+This version uses logistic regression written with NumPy and has no dashboard.
