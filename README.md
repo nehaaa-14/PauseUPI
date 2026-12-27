@@ -15,7 +15,7 @@ Detects payments that may be made under a scammer's pressure (authorised push pa
 Synthetic payments -> 3 models -> best one by validation PR-AUC -> threshold set for about
 2% false alarms -> risk score, reasons and action (allow / ask / pause).
 
-## Limitations (say these in your viva)
+## Limitations 
 - All data is synthetic and the scam patterns are hand-written, so scores are optimistic.
 - A real app may not be allowed to read call status. This needs user consent.
 - The risk score is not a calibrated probability.
